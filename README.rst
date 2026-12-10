@@ -60,6 +60,8 @@ Usage Example
 
 .. code-block:: python
 
+    import time
+
     import adafruit_ble
     from adafruit_ble.advertising.standard import SolicitServicesAdvertisement
     from adafruit_ble_apple_media import AppleMediaService
